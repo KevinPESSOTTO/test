@@ -1,5 +1,6 @@
+HTML
 <!DOCTYPE html>
-<html lang="fr">
+<html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">  
@@ -10,7 +11,7 @@
 </head>
 <body>
     <a-scene
-        mindar-image="imageTargetSrc: ./targets.mind; maxTrack: 1; filterMinCF: 0.001; filterBeta: 1000; warmupTolerance: 5; missTolerance: 5;" 
+        mindar-image="imageTargetSrc: ./targets.mind; maxTrack: 1; filterMinCF: 0.001; filterBeta: 10;" 
         color-space="sRGB" 
         renderer="colorManagement: true; sortObjects: true; alpha: true;" 
         device-orientation-permission-ui="enabled: false" 
@@ -27,7 +28,7 @@
             <a-gltf-model
                 position="0 0 0"
                 rotation="90 0 0"
-                scale="2 2 2"
+                scale="1 1 1"
                 src="#Planet"
                 animation-mixer="clip: *; loop: repeat"
                 id="DerPlanet"
